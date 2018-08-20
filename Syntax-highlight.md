@@ -17,7 +17,11 @@ function greet(){
 greet();
 `
 
-const highlightedCode = Prism.highlight(code, Prism.languages.javascript, 'javascript');
+const highlightedCode = Prism.highlight(
+  code,
+  Prism.languages.javascript,
+  'javascript'
+);
 
 demo
   .openApp('editor', {minHeight: '350px', windowTitle: '~/gdemo.rb'})
@@ -45,7 +49,11 @@ end
 greet
 `
 
-const highlightedCode = Prism.highlight(code, Prism.languages.ruby, 'ruby');
+const highlightedCode = Prism.highlight(
+  code,
+  Prism.languages.ruby,
+  'ruby'
+);
 
 demo
   .openApp('editor', {minHeight: '350px', windowTitle: '~/gdemo.rb'})
@@ -73,10 +81,27 @@ function greet(){
 greet();
 `
 
-const highlightedCode = Prism.highlight(code, Prism.languages.javascript, 'javascript');
+const highlightedCode = Prism.highlight(
+  code,
+  Prism.languages.javascript,
+  'javascript'
+);
 
 demo
   .openApp('editor', {minHeight: '350px', windowTitle: '~/gdemo.rb'})
   .write(highlightedCode)
   .end();
+```
+
+## Using Prism via CDN
+
+``` html
+<!-- Prism -->
+<script src="https://cdn.jsdelivr.net/npm/prismjs"></script>
+
+<!-- Prism Language-Specific -->
+<script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-ruby.js"></script>
+
+<!-- Prism Theme-Specific -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism-tomorrow.css">
 ```
