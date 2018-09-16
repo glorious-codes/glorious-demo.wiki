@@ -36,6 +36,7 @@ To highlight any language other than *HTML*, *CSS* or *Javascript*, make sure to
 
 ``` javascript
 import '@glorious/demo/gdemo.min.css';
+import 'prismjs/themes/prism-tomorrow.css';
 import GDemo from '@glorious/demo';
 import Prism from 'prismjs';
 import 'prismjs/components/prism-ruby'; // Ruby language specific package
@@ -67,7 +68,7 @@ demo
 Prism offers some excellent themes for you. To use one of them, all you need to do is to include the *Theme's CSS*:
 
 ``` javascript
-import 'prismjs/themes/prism-tomorrow.css'; // My favorite Prism theme
+import 'prismjs/themes/prism-dark.css'; // Some other Prism theme
 import '@glorious/demo/gdemo.min.css';
 import GDemo from '@glorious/demo';
 import Prism from 'prismjs';
