@@ -4,6 +4,7 @@ You can easily get your code highlighted using Glorious Demo with [PrismJS](http
 
 ``` javascript
 import '@glorious/demo/gdemo.min.css';
+import 'prismjs/themes/prism-tomorrow.css';
 import GDemo from '@glorious/demo';
 import Prism from 'prismjs';
 
